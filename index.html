@@ -29,7 +29,7 @@
             box-shadow: none;
         }
         .footer-note {
-            background: #081b4f;
+            background: #050505;
             color: #dbe3ff;
             margin: 0;
             font-size: 12px;
@@ -136,12 +136,16 @@
             border-radius: 0;
             overflow: hidden;
             flex-shrink: 0;
-            background: url('resize_RN-Other-1-283x300.jpg') no-repeat center;
-            background-size: contain;
+            background: #f7f7f7;
             display: inline-flex;
             align-items: center;
             justify-content: center;
             border: none;
+        }
+        .category-thumb img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
         }
         .category-thumb.blank {
             background: #f7f7f7;
@@ -160,13 +164,31 @@
             line-height: 1.4;
         }
         .footer-note {
-            margin-top: 0;
+            background: #050505;
+            color: #fff;
             text-align: center;
-            font-size: 12px;
-            color: #ffffffcc;
+            padding: 20px 24px 24px;
+            margin-top: 0;
+            font-size: 14px;
             line-height: 1.6;
-            padding: 10px 8px;
-        }
+            letter-spacing: 0.02em;
+}
+        .footer-note span {
+            display: block;
+            margin-bottom: 8px;
+}
+/* Add hyperlink styles matching detail.html */
+        .footer-note a {
+            color: #9c90ff;
+            text-decoration: none;
+}
+        .footer-note a:link,
+        .footer-note a:visited,
+        .footer-note a:hover,
+        .footer-note a:active {
+            color: #9c90ff;
+            text-decoration: none;
+}
     </style>
 </head>
 <body>
@@ -180,7 +202,9 @@
 
             <div class="category-wrap">
                 <a href="detail.html" class="category-item selected">
-                    <div class="category-thumb"></div>
+                    <div class="category-thumb">
+                        <img src="resize_RN-Other-1-283x300.jpg" alt="Re-Nutriv">
+                    </div>
                     <div class="category-text">
                         <h5>Re-Nutriv</h5>
                         <p>白金系列</p>
@@ -188,7 +212,7 @@
                 </a>
 
                 <div class="category-item">
-                    <div class="category-thumb"></div>
+                    <div class="category-thumb"><img src="resize_RN-Other-1-283x300.jpg" alt="Advanced Night Repair"></div>
                     <div class="category-text">
                         <h5>Advanced Night Repair</h5>
                         <p>面部修護系列</p>
@@ -196,7 +220,7 @@
                 </div>
 
                 <div class="category-item">
-                    <div class="category-thumb"></div>
+                    <div class="category-thumb"><img src="resize_RN-Other-1-283x300.jpg" alt="Advanced Night Repair Eye"></div>
                     <div class="category-text">
                         <h5>Advanced Night Repair Eye</h5>
                         <p>眼部修護系列</p>
@@ -204,7 +228,7 @@
                 </div>
 
                 <div class="category-item">
-                    <div class="category-thumb"></div>
+                    <div class="category-thumb"><img src="resize_RN-Other-1-283x300.jpg" alt="Micro Essence"></div>
                     <div class="category-text">
                         <h5>Micro Essence</h5>
                         <p>微精華系列</p>
@@ -212,7 +236,7 @@
                 </div>
 
                 <div class="category-item">
-                    <div class="category-thumb"></div>
+                    <div class="category-thumb"><img src="resize_RN-Other-1-283x300.jpg" alt="Revitalizing Supreme +"></div>
                     <div class="category-text">
                         <h5>Revitalizing Supreme +</h5>
                         <p>升級新生活膚系列</p>
@@ -220,7 +244,7 @@
                 </div>
 
                 <div class="category-item">
-                    <div class="category-thumb"></div>
+                    <div class="category-thumb"><img src="resize_RN-Other-1-283x300.jpg" alt="Nutritious"></div>
                     <div class="category-text">
                         <h5>Nutritious</h5>
                         <p>升級亮肌抗氧系列</p>
@@ -228,7 +252,7 @@
                 </div>
 
                 <div class="category-item">
-                    <div class="category-thumb"></div>
+                    <div class="category-thumb"><img src="resize_RN-Other-1-283x300.jpg" alt="Double Wear"></div>
                     <div class="category-text">
                         <h5>Double Wear</h5>
                         <p>粉底系列</p>
@@ -236,7 +260,9 @@
                 </div>
 
                 <div class="category-item">
-                    <div class="category-thumb"></div>
+                    <div class="category-thumb">
+                        <img src="resize_RN-Other-1-283x300.jpg" alt="Pure Color">
+                    </div>
                     <div class="category-text">
                         <h5>Pure Color</h5>
                         <p>高清純色唇膏系列</p>
@@ -246,9 +272,9 @@
         </div>
 
         <div class="footer-note">
-            <span>私隱政策和私隱聲明</span>
-            <span>條款及細則</span>
-            <span style="margin-top:12px;">© Estée Lauder Inc.</span>
+            <span><a href="https://www.esteelauder.com.hk/privacy" target="_blank">私隱政策和私隱聲明</a></span>
+            <span><a href="https://www.esteelauder.com.hk/terms-conditions" target="_blank">條款及細則</a></span>
+            <span>© Estée Lauder Inc</span>
         </div>
     </div>
 </body>

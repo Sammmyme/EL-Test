@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estée Lauder Hong Kong</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background: #fff;
+            color: #111;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            min-height: 100vh;
+            padding: 0;
+        }
+        .app-shell {
+            max-width: 420px;
+            margin: 0 auto;
+            padding: 0;
+        }
+        .page-panel {
+            background: #fff;
+            border-radius: 24px;
+            overflow: visible;
+            box-shadow: none;
+        }
+        .footer-note {
+            background: #081b4f;
+            color: #dbe3ff;
+            margin: 0;
+            font-size: 12px;
+            line-height: 1.6;
+            padding: 20px 16px 22px;
+            text-align: center;
+        }
+        .footer-note span {
+            display: block;
+            margin-bottom: 8px;
+        }
+        .page-header {
+            text-align: center;
+            padding: 20px 0 20px;
+            position: sticky;
+            top: 0;
+            background: #fff;
+            z-index: 10;
+        }
+        .page-header::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            height: 5px;
+            background: linear-gradient(90deg, #d4af37, #f5e4ae);
+        }
+        .brand-logo {
+            width: 240px;
+            max-width: 100%;
+            display: inline-block;
+        }
+        .hero-promo-img {
+            width: 100%;
+            display: block;
+            object-fit: cover;
+            margin-top: -5px;
+            position: relative;
+            z-index: 1;
+        }
+        .category-wrap {
+            position: relative;
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            display: block;
+            background: #fff;
+            overflow: visible;
+            border-radius: 0 0 24px 24px;
+        }
+        .category-item:last-child {
+            margin-bottom: 0;
+        }
+        .category-item:last-child::before {
+            border-bottom-left-radius: 0;
+        }
+        .category-wrap::before {
+            display: none;
+        }
+        .category-item {
+            display: grid;
+            grid-template-columns: auto 1fr auto;
+            align-items: center;
+            gap: 12px;
+            background: #fff;
+            padding: 14px 16px 14px 24px;
+            position: relative;
+            border: none;
+            margin: 0;
+            width: 100%;
+            border-radius: 0;
+            text-decoration: none;
+            color: inherit;
+            box-sizing: border-box;
+        }
+        .category-item::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 14px;
+            background: #000;
+            border-radius: 0 0 0 0;
+        }
+        .category-item:nth-child(odd)::before {
+            background: #000;
+        }
+        .category-item:nth-child(even)::before {
+            background: #d4af37;
+        }
+        .category-item + .category-item {
+            border-top: 1px solid #f0f0f2;
+        }
+        .category-item:last-child {
+        }
+        .category-item.selected {
+            background: #fff;
+        }
+        .category-thumb {
+            width: 52px;
+            height: 52px;
+            border-radius: 0;
+            overflow: hidden;
+            flex-shrink: 0;
+            background: #f7f7f7;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border: none;
+        }
+        .category-thumb img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+        .category-thumb.blank {
+            background: #f7f7f7;
+        }
+        .category-text h5 {
+            font-size: 15px;
+            margin: 0;
+            color: #111;
+            line-height: 1.2;
+            letter-spacing: 0.02em;
+        }
+        .category-text p {
+            margin: 4px 0 0;
+            font-size: 13px;
+            color: #555;
+            line-height: 1.4;
+        }
+        .footer-note {
+            margin-top: 0;
+            text-align: center;
+            font-size: 12px;
+            color: #ffffffcc;
+            line-height: 1.6;
+            padding: 10px 8px;
+        }
+    </style>
+</head>
+<body>
+    <div class="app-shell">
+        <div class="page-panel">
+            <header class="page-header">
+                <img src="logo.png" alt="Estée Lauder" class="brand-logo">
+            </header>
+
+            <img src="4x3_Estee-Lauder-TMall102136.jpg" alt="Estée Lauder hero image" class="hero-promo-img">
+
+            <div class="category-wrap">
+                <a href="detail.html" class="category-item selected">
+                    <div class="category-thumb">
+                        <img src="extracted_images/word/media/image5.jpeg" alt="Re-Nutriv">
+                    </div>
+                    <div class="category-text">
+                        <h5>Re-Nutriv</h5>
+                        <p>白金系列</p>
+                    </div>
+                </a>
+
+                <div class="category-item">
+                    <div class="category-thumb"><img src="extracted_images/word/media/image5.jpeg" alt="Re-Nutriv"></div>
+                    <div class="category-text">
+                        <h5>Advanced Night Repair</h5>
+                        <p>面部修護系列</p>
+                    </div>
+                </div>
+
+                <div class="category-item">
+                    <div class="category-thumb"><img src="extracted_images/word/media/image5.jpeg" alt="Re-Nutriv"></div>
+                    <div class="category-text">
+                        <h5>Advanced Night Repair Eye</h5>
+                        <p>眼部修護系列</p>
+                    </div>
+                </div>
+
+                <div class="category-item">
+                    <div class="category-thumb"><img src="extracted_images/word/media/image5.jpeg" alt="Re-Nutriv"></div>
+                    <div class="category-text">
+                        <h5>Micro Essence</h5>
+                        <p>微精華系列</p>
+                    </div>
+                </div>
+
+                <div class="category-item">
+                    <div class="category-thumb"><img src="extracted_images/word/media/image5.jpeg" alt="Re-Nutriv"></div>
+                    <div class="category-text">
+                        <h5>Revitalizing Supreme +</h5>
+                        <p>升級新生活膚系列</p>
+                    </div>
+                </div>
+
+                <div class="category-item">
+                    <div class="category-thumb"><img src="extracted_images/word/media/image5.jpeg" alt="Re-Nutriv"></div>
+                    <div class="category-text">
+                        <h5>Nutritious</h5>
+                        <p>升級亮肌抗氧系列</p>
+                    </div>
+                </div>
+
+                <div class="category-item">
+                    <div class="category-thumb"><img src="extracted_images/word/media/image5.jpeg" alt="Re-Nutriv"></div>
+                    <div class="category-text">
+                        <h5>Double Wear</h5>
+                        <p>粉底系列</p>
+                    </div>
+                </div>
+
+                <div class="category-item">
+                    <div class="category-thumb">
+                        <img src="extracted_images/word/media/image5.jpeg" alt="Re-Nutriv">
+                    </div>
+                    <div class="category-text">
+                        <h5>Pure Color</h5>
+                        <p>高清純色唇膏系列</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-note">
+            <span>私隱政策和私隱聲明</span>
+            <span>條款及細則</span>
+            <span style="margin-top:12px;">© Estée Lauder Inc.</span>
+        </div>
+    </div>
+</body>
+</html>
